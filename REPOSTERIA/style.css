@@ -1,0 +1,481 @@
+/* ==========================================
+   1. ESTILOS GENERALES Y PALETA DE COLORES
+   ========================================== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+:root {
+    --crema-claro: #F9F5EB;
+    --crema-oscuro: #EADBC8;
+    --rojo-vino: #A73121;
+    --cafe-oscuro: #3E2723;
+    --dorado: #D4AF37;
+    --blanco: #FFFFFF;
+}
+
+body {
+    background-color: var(--crema-claro);
+    color: var(--cafe-oscuro);
+    line-height: 1.6;
+    scroll-behavior: smooth; /* Desplazamiento suave al usar el menú */
+}
+
+/* ==========================================
+   2. ENCABEZADO (HEADER) Y LOGOTIPO
+   ========================================== */
+header {
+    background-color: var(--blanco);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 40px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08); /* Sombra más marcada para separar el menú del fondo */
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    height: 80px; /* Fijamos una altura estable para que nada se desborde */
+}
+
+.contenedor-logo {
+    display: flex;
+    align-items: center;
+    height: 100%; /* Alinea el contenedor verticalmente */
+}
+
+.img-logo {
+    height: 70px; /* Ajusta el tamaño para que quepa perfecto en los 80px del header */
+    width: auto;
+    object-fit: contain;
+    border-radius: 50%;
+}
+
+nav {
+    display: flex;
+    align-items: center;
+    height: 100%;
+}
+
+nav a {
+    color: var(--cafe-oscuro);
+    text-decoration: none;
+    margin-left: 20px;
+    font-weight: 600;
+    transition: color 0.3s;
+}
+
+nav a:hover {
+    color: var(--rojo-vino);
+}
+
+/* ==========================================
+   3. MENÚ DESPLEGABLE (DROPDOWN)
+   ========================================== */
+.desplegable {
+    position: relative;
+    display: inline-block;
+}
+
+.contenido-desplegable {
+    display: none;
+    position: absolute;
+    background-color: var(--blanco);
+    min-width: 180px;
+    box-shadow: 0px 8px 16px rgba(0,0,0,0.15);
+    border-radius: 4px;
+    z-index: 1;
+    margin-top: 5px;
+    border-top: 3px solid var(--rojo-vino);
+}
+
+.contenido-desplegable a {
+    color: var(--cafe-oscuro);
+    padding: 12px 16px;
+    text-decoration: none;
+    display: block;
+    margin-left: 0;
+    font-size: 14px;
+    font-weight: normal;
+}
+
+.contenido-desplegable a:hover {
+    background-color: var(--crema-claro);
+    color: var(--rojo-vino);
+}
+
+/* Acción de despliegue al pasar el mouse */
+.desplegable:hover .contenido-desplegable {
+    display: block;
+}
+
+/* ==========================================
+   4. SECCIÓN HERO (PORTADA PRINCIPAL)
+   ========================================== */
+.hero {
+    background-color: var(--rojo-vino);
+    color: var(--blanco);
+    text-align: center;
+    padding: 100px 20px;
+}
+
+.hero h1 {
+    font-size: 48px;
+    letter-spacing: 3px;
+    margin-bottom: 5px;
+    color: var(--crema-claro);
+}
+
+.hero .subtitulo {
+    font-size: 20px;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    margin-bottom: 15px;
+    color: var(--crema-oscuro);
+}
+
+.hero .eslogan {
+    font-style: italic;
+    font-size: 22px;
+    margin-bottom: 30px;
+}
+
+/
+/* ==========================================
+   5. SECCIÓN INFORMACIÓN (DOS COLUMNAS)
+   ========================================== */
+.contenedor-dos-columnas {
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.columna {
+    flex: 1;
+    min-width: 300px;
+    padding: 60px 50px;
+}
+
+.columna.crema {
+    background-color: var(--crema-oscuro);
+}
+
+.columna.rojo {
+    background-color: var(--rojo-vino);
+    color: var(--blanco);
+}
+
+.columna h2 {
+    font-size: 28px;
+    margin-bottom: 20px;
+}
+
+.columna ul {
+    list-style-type: none;
+}
+
+.columna ul li {
+    margin-bottom: 15px;
+}
+
+/* ==========================================
+   6. SECCIÓN PRODUCTOS Y TARJETAS
+   ========================================== */
+.productos {
+    padding: 60px 20px;
+    text-align: center;
+}
+
+.productos h2 {
+    font-size: 32px;
+    margin-bottom: 40px;
+}
+
+.contenedor-productos {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    flex-wrap: wrap;
+}
+
+.tarjeta {
+    background-color: var(--blanco);
+    width: 45%;
+    min-width: 300px;
+    border-radius: 12px;
+    overflow: hidden; /* Corta esquinas de la imagen */
+    box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+    border-top: 5px solid var(--rojo-vino);
+    scroll-margin-top: 90px; /* Evita que el menú fijo tape el título */
+    display: flex;
+    flex-direction: column;
+}
+
+.img-producto {
+    width: 100%;
+    height: 250px;
+    object-fit: cover; /* Evita distorsión de fotos */
+}
+
+.tarjeta-contenido {
+    padding: 25px;
+    text-align: left;
+}
+
+.tarjeta h3 {
+    font-size: 24px;
+    margin-bottom: 12px;
+    color: var(--rojo-vino);
+}
+
+.tarjeta p {
+    margin-bottom: 12px;
+    color: var(--cafe-oscuro);
+    font-size: 15px;
+}
+
+.detalles-tarjeta {
+    font-size: 14px;
+    font-style: italic;
+    color: #666;
+    border-top: 1px dashed var(--crema-oscuro);
+    padding-top: 10px;
+    margin-top: 10px;
+}
+
+/* ==========================================
+   7. SECCIÓN LABORATORIO CREATIVO
+   ========================================== */
+.laboratorio {
+    background-color: var(--crema-oscuro);
+    padding: 60px 20px;
+    text-align: center;
+    scroll-margin-top: 90px;
+}
+
+.laboratorio h2 {
+    font-size: 32px;
+    margin-bottom: 10px;
+}
+
+.sub-lab {
+    font-style: italic;
+    margin-bottom: 40px;
+}
+
+.pasos-contenedor {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+.paso {
+    background-color: var(--blanco);
+    padding: 25px;
+    border-radius: 8px;
+    width: 300px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+}
+
+.paso h4 {
+    font-size: 18px;
+    margin-bottom: 10px;
+}
+
+.paso-1 h4 { color: var(--cafe-oscuro); border-bottom: 3px solid var(--cafe-oscuro); }
+.paso-2 h4 { color: var(--rojo-vino); border-bottom: 3px solid var(--rojo-vino); }
+.paso-3 h4 { color: var(--dorado); border-bottom: 3px solid var(--dorado); }
+
+/* ==========================================
+   8. SECCIÓN FORMULARIO DE COTIZACIÓN
+   ========================================== */
+.seccion-formulario {
+    padding: 60px 20px;
+    background-color: var(--crema-oscuro);
+    display: flex;
+    justify-content: center;
+    scroll-margin-top: 80px;
+}
+
+.contenedor-formulario {
+    background-color: var(--blanco);
+    padding: 40px;
+    border-radius: 12px;
+    width: 100%;
+    max-width: 600px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+}
+
+.contenedor-formulario h2 {
+    text-align: center;
+    margin-bottom: 10px;
+    color: var(--rojo-vino);
+}
+
+.contenedor-formulario p {
+    text-align: center;
+    margin-bottom: 30px;
+    color: #666;
+}
+
+.grupo-campo {
+    margin-bottom: 20px;
+}
+
+.grupo-campo label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: 600;
+}
+
+.grupo-campo input, 
+.grupo-campo select, 
+.grupo-campo textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 16px;
+    background-color: #fafafa;
+    color: var(--cafe-oscuro);
+}
+
+.grupo-campo input:focus, 
+.grupo-campo select:focus, 
+.grupo-campo textarea:focus {
+    outline: none;
+    border-color: var(--rojo-vino);
+    background-color: var(--blanco);
+}
+
+.btn-enviar {
+    background-color: var(--rojo-vino);
+    color: white;
+    border: none;
+    width: 100%;
+    padding: 14px;
+    font-size: 18px;
+    font-weight: bold;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.btn-enviar:hover {
+    background-color: #8c2518;
+}
+
+/* ==========================================
+   9. SECCIÓN CONTACTO DIRECTO
+   ========================================== */
+.contacto {
+    background-color: var(--blanco);
+    padding: 60px 20px;
+    text-align: center;
+    scroll-margin-top: 80px;
+}
+
+.contacto h2 {
+    font-size: 32px;
+    margin-bottom: 10px;
+}
+
+.llamado {
+    font-size: 20px;
+    font-weight: bold;
+    color: var(--rojo-vino);
+    margin-bottom: 30px;
+}
+
+.info-contacto {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    flex-wrap: wrap;
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.dato {
+    width: 200px;
+    margin-bottom: 20px;
+}
+
+.dato strong {
+    display: block;
+    margin-bottom: 5px;
+    color: var(--rojo-vino);
+}
+
+/* ==========================================
+   10. PIE DE PÁGINA (FOOTER)
+   ========================================== */
+footer {
+    background-color: var(--cafe-oscuro);
+    color: var(--blanco);
+    text-align: center;
+    padding: 20px;
+}
+
+/* ==========================================
+   11. DISEÑO DE PÁGINA DE AGRADECIMIENTO
+   ========================================== */
+.pantalla-gracias {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 80vh;
+    text-align: center;
+    padding: 20px;
+}
+
+.caja-gracias {
+    background-color: var(--blanco);
+    padding: 50px 40px;
+    border-radius: 12px;
+    box-shadow: 0 4px 25px rgba(0,0,0,0.1);
+    max-width: 500px;
+    border-top: 6px solid var(--rojo-vino);
+}
+
+.caja-gracias h1 {
+    color: var(--rojo-vino);
+    margin-bottom: 15px;
+    font-size: 36px;
+}
+
+.caja-gracias p {
+    font-size: 18px;
+    margin-bottom: 30px;
+    color: var(--cafe-oscuro);
+}
+
+.btn-regresar {
+    background-color: var(--rojo-vino);
+    color: white;
+    text-decoration: none;
+    padding: 12px 25px;
+    border-radius: 25px;
+    font-weight: bold;
+    transition: background-color 0.3s;
+    display: inline-block;
+}
+
+.btn-regresar:hover {
+    background-color: #8c2518;
+}
+
+/* Estilos para enlaces en la sección de contacto */
+.contacto a {
+    color: var(--rojo-vino);
+    text-decoration: none;
+    font-weight: bold;
+    transition: color 0.3s;
+}
+
+.contacto a:hover {
+    color: var(--dorado);
+    text-decoration: underline;
+}

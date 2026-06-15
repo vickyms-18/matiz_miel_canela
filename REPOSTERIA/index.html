@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Matiz Miel y Canela - Repostería y Alta Pastelería</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Encabezado con Logotipo e Imagen -->
+    <header>
+        <div class="contenedor-logo">
+            <img src="logo.png" alt="Logo Matiz Miel y Canela" class="img-logo">
+        </div>
+        <nav>
+            <a href="#inicio">Inicio</a>
+            <a href="#nosotros">Nosotros</a>
+            
+            <!-- Contenedor del menú desplegable -->
+            <div class="desplegable">
+                <a href="#servicios" class="enlace-desplegable">Productos ▾</a>
+                <div class="contenido-desplegable">
+                    <a href="#pasteles">Diseño de Pasteles</a>
+                    <a href="#galletas">Galletas Decoradas</a>
+                    <a href="#laboratorio">Laboratorio Creativo</a>
+                </div>
+            </div>
+
+            <a href="#formulario">Cotizar</a>
+            <a href="#contacto">Contacto</a>
+        </nav>
+    </header>
+
+    <!-- Sección Hero (Inicio) -->
+    <section id="inicio" class="hero">
+        <div class="hero-contenido">
+            <h1>MATIZ MIEL Y CANELA</h1>
+            <p class="subtitulo">Pastelería y Alta Repostería</p>
+            <p class="eslogan">"Diseño exclusivo, sabor inolvidable"</p>
+        </div>
+    </section>
+
+    <!-- Sección Nosotros y Propuesta de Valor -->
+    <section id="nosotros" class="seccion-info">
+        <div class="contenedor-dos-columnas">
+            <div class="columna crema">
+                <h2>Nuestra Esencia & Innovación</h2>
+                <p>"En 'Matiz miel y canela', fusionamos el arte de la repostería tradicional con un enfoque tecnológico e innovador. Creemos que cada celebración merece una pieza central única, por lo que transformamos tus ideas en sabores y diseños espectaculares."</p>
+            </div>
+            <div class="columna rojo">
+                <h2>Propuesta de Valor</h2>
+                <ul>
+                    <li><strong>100% Personalizado:</strong> Tú eres el diseñador. Eliges desde el tipo de bizcocho hasta el nivel de dulzor.</li>
+                    <li><strong>Ingredientes Premium:</strong> Trabajamos exclusivamente con materia prima local, de alta calidad y sin conservadores artificiales.</li>
+                    <li><strong>Compromiso Tecnológico:</strong> Visualiza y cotiza tus diseños de forma digital e inmediata.</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección de Servicios y Productos (CON IMÁGENES INCLUIDAS) -->
+    <section id="servicios" class="productos">
+        <h2>Nuestras Especialidades</h2>
+        <div class="contenedor-productos">
+            
+            <div id="pasteles" class="tarjeta">
+                <img src="pastel.jpg" alt="Diseño de Pasteles Personalizados" class="img-producto">
+                <div class="tarjeta-contenido">
+                    <h3>Diseño de Pasteles</h3>
+                    <p>Modelados únicos en fondant, buttercream y decoraciones personalizadas para bodas, XV años y cumpleaños.</p>
+                    <p class="detalles-tarjeta">Pastel de Autor Escultórico, Minimalista & Elegante, y Pasteles de Números o Letras.</p>
+                </div>
+            </div>
+
+            <div id="galletas" class="tarjeta">
+                <img src="galletas.jpg" alt="Galletas Decoradas Artesanales" class="img-producto">
+                <div class="tarjeta-contenido">
+                    <h3>Galletas Decoradas</h3>
+                    <p>Galletas de mantequilla de alta calidad decoradas artísticamente a mano con royal icing para recuerdos y eventos corporativos.</p>
+                    <p class="detalles-tarjeta">Galletas Temáticas impresas, Acuarela & Pintura a Mano, y Gourmet Box surtidas.</p>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Sección Laboratorio Creativo -->
+    <section id="laboratorio" class="laboratorio">
+        <h2>Laboratorio Creativo</h2>
+        <p class="sub-lab">Diseñamos tu experiencia dulce en 3 simples pasos. Innovación en el servicio:</p>
+        
+        <div class="pasos-contenedor">
+            <div class="paso paso-1">
+                <h4>Paso 1: Define tu Base</h4>
+                <p>Elige el sabor del bizcocho (Vainilla de Papantla, Chocolate Belga o Red Velvet) y el relleno artesanal.</p>
+            </div>
+            <div class="paso paso-2">
+                <h4>Paso 2: Comparte tu Idea</h4>
+                <p>Envíanos tu paleta de colores, tema o una fotografía de referencia para adaptar el diseño a tu medida.</p>
+            </div>
+            <div class="paso paso-3">
+                <h4>Paso 3: Digitalización & Entrega</h4>
+                <p>Aprobamos contigo el boceto digital final y programamos la entrega a domicilio con transporte refrigerado.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección: Formulario con redirección de Agradecimiento -->
+    <section id="formulario" class="seccion-formulario">
+        <div class="contenedor-formulario">
+            <h2>Cotiza tu Evento</h2>
+            <p>Cuéntanos tu idea y nos pondremos en contacto contigo a la brevedad.</p>
+            
+            <form action="https://formspree.io/f/mnjyvjkz"method="POST">
+
+
+                
+                <div class="grupo-campo">
+                    <label for="nombre">Nombre Completo:</label>
+                    <input type="text" id="nombre" name="Nombre" required placeholder="Ej. María Pérez">
+                </div>
+
+                <div class="grupo-campo">
+                    <label for="telefono">Teléfono / WhatsApp:</label>
+                    <input type="tel" id="telefono" name="Telefono" required placeholder="Ej. 899 123 4567">
+                </div>
+
+                <div class="grupo-campo">
+                    <label for="producto">¿Qué te gustaría cotizar?:</label>
+                    <select id="producto" name="Producto_Interes" required>
+                        <option value="" disabled selected>Selecciona una opción</option>
+                        <option value="pastel">Pastel Personalizado</option>
+                        <option value="galletas">Galletas Decoradas</option>
+                        <option value="gourmet">Gourmet Box / Surtido</option>
+                        <option value="otro">Otro pedido especial</option>
+                    </select>
+                </div>
+
+                <div class="grupo-campo">
+                    <label for="mensaje">Detalles de tu diseño (Sabor, porciones, temática):</label>
+                    <textarea id="mensaje" name="Detalles_Diseno" rows="4" required placeholder="Describe cómo imaginas el pastel de tus sueños..."></textarea>
+                </div>
+
+                <button type="submit" class="btn-enviar">Enviar Solicitud por Correo</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Sección Pedidos y Contacto -->
+    <section id="contacto" class="contacto">
+        <h2>Pedidos y Contactos</h2>
+        <p class="llamado">¡HAZ EL PASTEL DE TUS SUEÑOS!</p>
+        
+        <div class="info-contacto">
+            <div class="dato">
+                <strong>📍 Dirección:</strong>
+                <p>Calle Londres, Col. Cañada. Reynosa, Tamaulipas</p>
+            </div>
+            <div class="dato">
+                <strong>📞 Teléfono / WhatsApp:</strong>
+                <p>+528994661737</p>
+            </div>
+            <div class="dato">
+                <strong>🕒 Horario:</strong>
+                <p>Lun - Sáb: 9:00 AM - 8:00 PM<br>Dom: 10:00 AM - 4:00 PM</p>
+            </div>
+        <div class="dato">
+            <strong>🌐 Síguenos en redes:</strong>
+            <p>
+                <a href="https://www.facebook.com/share/1BSLEVpTKx/" target="_blank">Facebook</a> |
+                <a href="https://www.tiktok.com/@matiz.miel.y.cane?_r=1&_t=ZS-9787ai5a6Jo" target="_blank">TikTok</a> |
+                <a href="https://www.instagram.com/matiz_miel_y_canela?igsh=MTM5eWxpMnY0Ymh0ZQ==" target="_blank">Instagram</a>
+            </p>
+        </div>
+    </div>
+</section>
+
+    <!-- Pie de página -->
+    <footer>
+        <p>&copy; 2026 Matiz Miel y Canela. Todos los derechos reservados.</p>
+    </footer>
+
+</body>
+</html>
